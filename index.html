@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bakery Order Form</title>
+</head>
+<body>
+
+    <h2>Bakery Order Form</h2>
+
+    <form action="/submit-order" method="POST">
+
+        <label for="customer">Customer Name:</label>
+        <input type="text" id="customer" name="customer">
+
+        <br><br>
+
+        <label for="order">Type of Order:</label>
+        <select id="order" name="order">
+
+            <option value="birthday cake">Birthday Cake</option>
+            <option value="wedding cake">Wedding Cake</option>
+            <option value="cupcakes">Cupcakes</option>
+            <option value="bread">Bread</option>
+
+        </select>
+
+        <br><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea>
+        <br><br>
+
+        
+
+        <button type="submit">Submit Order</button>
+
+
+
+    </form>
+
+</body>
+</html>
